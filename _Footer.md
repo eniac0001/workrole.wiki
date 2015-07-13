@@ -1,1 +1,1 @@
-&copys; 2015 woerwosi.com
+2015 &copy; woerwosi.com
